@@ -1,9 +1,9 @@
-** Wiki **
+**Wiki**
 
-*[Home](https://github.com/VandyGravity)
+* [Home](https://github.com/VandyGravity)
 
-** Getting started on ACCRE **
+**Getting started on ACCRE**
 
-*[Installing Einstein Toolkit]()
+* [Installing Einstein Toolkit]()
 
-*[More stuff]()
+* [More stuff]()
