@@ -8,8 +8,8 @@
 
 * [More stuff]()
 
-**Gravitational Waves
+**Gravitational Waves**
 
-**General Relativity
+**General Relativity**
 
-**N-body work
+**N-body work**
